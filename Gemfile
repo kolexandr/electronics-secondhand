@@ -14,7 +14,7 @@ gem "jbuilder"
 gem "tzinfo-data", platforms: %i[ windows jruby ]
 
 gem "solid_cache"
-gem "sidekiq", "~> 8.0"
+gem "sidekiq", "~> 8.1"
 gem "solid_cable"
 
 gem "bootsnap", require: false
